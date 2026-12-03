@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "Please cite the paper using the preferred citation below."
+title: "Disproof of the Sharpness of the Zhang–Guo (2002) / ICM 2002 Feedback Capability Bound for All Orders p ≥ 3"
+authors:
+  - family-names: "Cao"
+    given-names: "Sen"
+repository-code: "https://github.com/QinDanan/zhang-guo-feedback-capability"
+preferred-citation:
+  type: unpublished
+  title: "Disproof of the Sharpness of the Zhang–Guo (2002) / ICM 2002 Feedback Capability Bound for All Orders p ≥ 3"
+  authors:
+    - family-names: "Cao"
+      given-names: "Sen"
+  year: 2026
+  version: "1.0.0"
+  doi: "10.5281/zenodo.24771605"
+  url: "https://doi.org/10.5281/zenodo.24771605"
